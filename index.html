@@ -314,6 +314,7 @@ src="https://www.facebook.com/tr?id=4633956003550601&ev=PageView&noscript=1"
           <div class="dd-panel" role="listbox">
             <div class="dd-option" data-value="Sim, tenho esse valor à vista">Sim, tenho esse valor à vista<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
             <div class="dd-option" data-value="Sim, posso parcelar em até 19x sem juros">Sim, posso parcelar em até 19x sem juros<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="dd-option" data-value="Sim, pretendo financiar pelo banco">Sim, pretendo financiar pelo banco<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
             <div class="dd-option" data-value="Preciso organizar um pouco mais">Preciso organizar um pouco mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
             <div class="dd-option" data-value="No momento não, só estou pesquisando">No momento não, só estou pesquisando<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
           </div>
@@ -650,7 +651,9 @@ src="https://www.facebook.com/tr?id=4633956003550601&ev=PageView&noscript=1"
     submitBtn.querySelector('svg').style.display = 'none';
 
     setTimeout(()=>{
-      const temOrcamento = data.orcamento === 'Sim, tenho esse valor à vista' || data.orcamento === 'Sim, posso parcelar em até 19x sem juros';
+      const temOrcamento = data.orcamento === 'Sim, tenho esse valor à vista'
+        || data.orcamento === 'Sim, posso parcelar em até 19x sem juros'
+        || data.orcamento === 'Sim, pretendo financiar pelo banco';
 
       if(typeof fbq === 'function'){
         fbq('track', 'Lead');
